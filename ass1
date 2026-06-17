@@ -1,0 +1,10 @@
+<?php
+	if(!isset($_COOKIE['access']))
+		setcookie('access',0);
+	else
+	{
+		$page_access=$_COOKIE['access'];
+		setcookie('access',++$page_access);
+			echo "This page is accessed ".$_COOKIE['access']." times";
+	}
+?>
